@@ -1,2 +1,1 @@
-Welcome to the app wiki!
-Indigint Inventory Manager
+Welcome to the app wiki for Indigint Inventory Manager!
