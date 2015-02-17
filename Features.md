@@ -1,4 +1,4 @@
-FRONT END (17) :
+FRONT END :
 * Navigation box (will be in header)
 * Landing page (sign up, login, contact, promo?)
 * Sign up page (lots of input boxes)
@@ -8,7 +8,7 @@ FRONT END (17) :
 * User login ( page, widget )
 * Uniform CSS ( color scheme, header, footer)
 
-BACK END (17) :
+BACK END :
 * Database
 * Purchase Order Table ( add, edit, delete )
 * Item Table ( add, edit, delete )
