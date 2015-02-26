@@ -9,10 +9,10 @@ FRONT END :
 * Uniform CSS ( color scheme, header, footer)
 
 BACK END :
+* [Admin login page](https://github.com/Indigint/app/wiki/Admin-Login-Page)
 * Database
 * Purchase Order Table ( add, edit, delete )
 * Item Table ( add, edit, delete )
 * Vender Table ( add, edit, delete )
 * Customer Table ( add, edit, delete )
 * Customer Purchases Table ( add, edit, delete )
-* Admin login page
