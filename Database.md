@@ -1,0 +1,1 @@
+The inventory app uses a SQLite3 database to store data.
