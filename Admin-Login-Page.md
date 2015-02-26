@@ -1,1 +1,4 @@
-The admin login page is simple. Just enter your username and password, then click "Log in".
+The admin login page is simple:
+
+1. Enter your username and password
+2. Click "Log in"
