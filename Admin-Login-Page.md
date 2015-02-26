@@ -1,0 +1,1 @@
+The admin login page is simple. Just enter your username and password, then click "Log in".
