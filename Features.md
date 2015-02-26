@@ -10,7 +10,7 @@ FRONT END :
 
 BACK END :
 * [Admin login page](https://github.com/Indigint/app/wiki/Admin-Login-Page)
-* Database
+* [Database](https://github.com/Indigint/app/wiki/Database)
 * Purchase Order Table ( add, edit, delete )
 * Item Table ( add, edit, delete )
 * Vender Table ( add, edit, delete )
