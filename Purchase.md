@@ -1,0 +1,1 @@
+On the Purchase page you can add, edit, or delete purchases.
