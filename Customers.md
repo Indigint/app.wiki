@@ -1,1 +1,0 @@
-On the Customers page you can add, edit, or delete customers.
