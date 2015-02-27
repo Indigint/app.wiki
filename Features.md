@@ -13,6 +13,6 @@ BACK END :
 * [Database](https://github.com/Indigint/app/wiki/Database)
 * Purchase Order Table ( add, edit, delete )
 * Item Table ( add, edit, delete )
-* Vender Table ( add, edit, delete )
+* Vendor Table ( add, edit, delete )
 * Customer Table ( add, edit, delete )
 * Customer Purchases Table ( add, edit, delete )
