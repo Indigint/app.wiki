@@ -1,0 +1,1 @@
+On the Vendor page you can add, edit, or delete vendors.
