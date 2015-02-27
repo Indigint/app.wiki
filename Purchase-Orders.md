@@ -1,0 +1,1 @@
+On the Purchase Orders page you can add, edit, or delete purchase orders.
