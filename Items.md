@@ -1,0 +1,1 @@
+On the Items page you can add, edit, or delete items.
