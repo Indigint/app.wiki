@@ -5,4 +5,4 @@ There are six main database tables used in the inventory app.
 * [PO Link Purchase](https://github.com/Indigint/app/wiki/PO-Link-Purchases) Table
 * [Purchase Order](https://github.com/Indigint/app/wiki/Purchase-Orders) Table
 * [Purchase](https://github.com/Indigint/app/wiki/Purchases) Table
-* [Vender](https://github.com/Indigint/app/wiki/Vendors) Table
+* [Vendor](https://github.com/Indigint/app/wiki/Vendors) Table
