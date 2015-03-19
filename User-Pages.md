@@ -1,0 +1,1 @@
+[Sign up page](https://github.com/Indigint/app/wiki/Sign-Up-Page)
