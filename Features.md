@@ -1,7 +1,7 @@
 FRONT END :
 * Navigation box (will be in header)
 * Landing page (sign up, login, contact, promo?)
-* Sign up page (lots of input boxes)
+* [Sign up page](https://github.com/Indigint/app/wiki/Sign-Up-Page) (lots of input boxes)
 * Dashboard page (sign out, view po, view user info)
 * PO page
 * About page ( bio, contact info )
